@@ -1,6 +1,10 @@
 ## Development standards
 Improvements and new features are greatly appreciated. In order to make your contribution best suited and keep a homogeneous package, we ask to follow some basic standards.
 
+### Documentation
+
+Reliable documentation is a must. It will make information easily accessible, helping new users learn quickly. For scikit-maad, we ask to follow the [numpy format](https://numpydoc.readthedocs.io/en/latest/example.html#). This allows us to have compile an online html documentation with [Sphynx](https://www.sphinx-doc.org/en/master/).
+
 ### Variable names
 - audio signal: `s`
 - Frequency sampling or sampling frequency: `fs`
