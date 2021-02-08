@@ -1,5 +1,17 @@
+## How to contribute to scikit-maad
+Improvements and new features are greatly appreciated. If you would like to contribute developing new features or making improvements to the available package, please follow the following steps:
+
+1. Create an issue at [github](https://github.com/scikit-maad/scikit-maad/issues) describing the feature or bug.
+2. The development team will determine if the feature should be added, or the bug fixed.
+3. Discuss implementation details on the issue thread and reach consensus.
+4. Once consensus is reached, start a pull request. Be sure to **always discuss the feature/fix before creating a pull request**.
+5. Implement the feature/fix ensuring all test unit pass and full documentation is available and updated.
+6. Request code review obnce the pull request is ready for review.
+7. Fix requested changes until the pull requested is approved.
+8. Once approved, the changes will be merged into the development branch. If necessary, the package will have a new release.
+
 ## Development standards
-Improvements and new features are greatly appreciated. In order to make your contribution best suited and keep a homogeneous package, we ask to follow some basic standards.
+In order to make your contribution best suited and keep a homogeneous package, we ask to follow some basic standards.
 
 ### Documentation
 
