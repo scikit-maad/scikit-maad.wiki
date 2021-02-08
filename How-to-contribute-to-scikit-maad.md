@@ -1,4 +1,3 @@
-## How to contribute to scikit-maad
 Improvements and new features are greatly appreciated. If you would like to contribute developing new features or making improvements to the available package, please follow the following steps:
 
 1. Create an issue at [github](https://github.com/scikit-maad/scikit-maad/issues) describing the feature or bug.
