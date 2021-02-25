@@ -1,0 +1,49 @@
+# Sphinx online documentation
+
+We use Sphinx to automatically generate an html version of the documentation. The html documentation is then uploaded to Github Pages for online access.
+
+## Dependencies
+
+To update the documentation you will need the last Sphinx version and two extensions: the web page theme (sphinx_rtd_theme), and the gallery of examples (sphinx-gallery).
+
+```bash
+pip install -U sphinx
+pip install sphinx_rtd_theme, sphinx-gallery
+```
+
+## Update the html documentation
+
+From a Unix terminal, follow these steps:
+
+1. Go to the sphinx directory
+
+`~/scikit-maad/docs/sphinx/`
+
+2. Check that the directory `~/scikit-maad/docs/sphinx/_static` exists. If it is not there, make the new directory.
+
+`mkdir _static`
+
+3. Remove the current documentation.
+
+`make clean`
+
+4. Generate new documentation.
+
+`make html`
+
+5. The result can be checked in the build directory: `~/scikit-maad/docs/sphinx/_build/html/`
+
+6. If the documentation is ok, make a copy in ~/scikit-maad/docs/
+
+`cp -a docs/sphinx/_build/html/. docs/`
+
+7. Push the new documentation to Github:
+
+`git push origin <working branch>`
+After some minutes, the documentation will be available online.
+
+Note: Whenever the documentation is updated, it is necessary to first do the commands `make clean` and then `make html`. If the general structure of the documentation is modified it is necessary, before doing these commands, to remove the directories `_autosummary` and `_auto_examples`.
+
+## Documentation format
+
+The documentation is done using the **[numpydoc format](https://numpydoc.readthedocs.io/en/latest/example.html#r1a7d9ce27141-1)**. Please take into account the spaces between sections and a correct indentation in the paragraphs.
