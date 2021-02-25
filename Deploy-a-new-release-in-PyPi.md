@@ -3,9 +3,19 @@ Basic info for configuring setup.py and uploading the package to Pypi
 Easiest is to use setuptools. See web page: https://setuptools.readthedocs.io/en/latest/setuptools.html#basic-use
 More info -> https://docs.python.org/3.7/distutils/setupscript.html)
 
-1. Update setuptools
+1. Update the tools needed: setuptools and twine
 
-`conda update setuptools`
+```bash 
+conda update setuptools
+conda update twine
+```
+
+If you are using pip, use:
+
+```bash 
+pip install setuptools --upgrade
+pip install twine --upgrade
+```
 
 2. Edit file setup.py
 
