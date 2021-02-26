@@ -1,5 +1,8 @@
 Basic info for configuring setup.py and uploading the package to Pypi
 ---------------------------------------------------------------------
+
+Note: The way Python packages is shifting and this set of instructions will need to be modified soon. More info [here](https://setuptools.readthedocs.io/en/latest/userguide/quickstart.html#id2).
+
 Easiest is to use setuptools. See web page: https://setuptools.readthedocs.io/en/latest/setuptools.html#basic-use
 More info -> https://docs.python.org/3.7/distutils/setupscript.html)
 
