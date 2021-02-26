@@ -19,9 +19,13 @@ pip install twine --upgrade
 
 2. Edit file setup.py
 
-3. Compile the packaging
+3. Remove old distributions and compile the packaging
 
-`python3 setup.py sdist bdist_wheel`
+
+```bash
+python3 setup.py clean
+python3 setup.py sdist bdist_wheel
+```
 
 more info -> https://packaging.python.org/tutorials/packaging-projects/#generating-distribution-archives
 
