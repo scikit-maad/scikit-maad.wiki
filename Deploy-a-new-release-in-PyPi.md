@@ -34,7 +34,7 @@ more info -> https://packaging.python.org/tutorials/packaging-projects/#generati
 Open account at [TestPyPi](https://packaging.python.org/guides/using-testpypi/)
 If every thing is setup, just run on the terminal:
 
-`python3 -m twine upload --repository-url https://test.pypi.org/legacy/ dist/<name_ofdist.whl>`
+`python3 -m twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 
 5. check if module can be installed in a virtual environment
 ```bash
@@ -43,5 +43,8 @@ conda activate test_venv
 pip install -i https://test.pypi.org/simple/ scikit-maad==<version>
 conda list
 ```
-Remaining issue:
-__init__ file is not copied because of problems with namespace setuptools. But where to put them then?
+6. Make all the necessary tests and check that the information is correctly displayed in TestPyPi.
+
+7. Once everything is correct, upload to PyPi.
+
+`twine upload dist/*`
