@@ -6,8 +6,10 @@ Basic info for configuring setup.py and uploading the package to Pypi
 Easiest is to use setuptools. See web page: https://setuptools.readthedocs.io/en/latest/setuptools.html#basic-use
 More info -> https://docs.python.org/3.7/distutils/setupscript.html)
 
-1. Update the tools needed: setuptools and twine
+1. Prepare account user and password and update tools 
+You will need a [TestPyPi](https://packaging.python.org/guides/using-testpypi/) account and ask collaborators for the user and password of scikit-maad [PyPI](https://pypi.org/) account.
 
+Update the tools needed: setuptools and twine
 ```bash 
 conda update setuptools
 conda update twine
