@@ -6,7 +6,7 @@ Basic info for configuring setup.py and uploading the package to Pypi
 Easiest is to use setuptools. See web page: https://setuptools.readthedocs.io/en/latest/setuptools.html#basic-use
 More info -> https://docs.python.org/3.7/distutils/setupscript.html)
 
-1. Prepare account user and password and update tools 
+### 1. Prepare account user and password and update tools 
 You will need a [TestPyPi](https://packaging.python.org/guides/using-testpypi/) account and ask collaborators for the user and password of scikit-maad [PyPI](https://pypi.org/) account.
 
 Update the tools needed: setuptools and twine
@@ -22,10 +22,9 @@ pip install setuptools --upgrade
 pip install twine --upgrade
 ```
 
-2. Edit file setup.py
+### 2. Edit files setup.py and maad/version.py
 
-3. Remove old distributions and compile the packaging
-
+### 3. Remove old distributions and compile the packaging
 
 ```bash
 python3 setup.py clean
@@ -34,22 +33,22 @@ python3 setup.py sdist bdist_wheel
 
 more info -> https://packaging.python.org/tutorials/packaging-projects/#generating-distribution-archives
 
-4. Upload and try on testPyPI
+### 4. Upload and try on testPyPI
 
 Open account at [TestPyPi](https://packaging.python.org/guides/using-testpypi/)
 If every thing is setup, just run on the terminal:
 
 `python3 -m twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 
-5. check if module can be installed in a virtual environment
+### 5. check if module can be installed in a virtual environment
 ```bash
 conda create --name test_venv
 conda activate test_venv
 pip install -i https://test.pypi.org/simple/ scikit-maad==<version>
 conda list
 ```
-6. Make all the necessary tests and check that the information is correctly displayed in TestPyPi.
+### 6. Make all the necessary tests and check that the information is correctly displayed in TestPyPi.
 
-7. Once everything is correct, upload to PyPi.
+### 7. Once everything is correct, upload to PyPi.
 
 `twine upload dist/*`
