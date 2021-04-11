@@ -35,11 +35,19 @@ From a Unix terminal, follow these steps:
 
 6. If the documentation is ok, make a copy in ~/scikit-maad/docs/
 
-`cp -a docs/sphinx/_build/html/. docs/`
+```
+cd ../../ # go back to the ~/scikit-maad root directory
+cp -a docs/sphinx/_build/html/. docs/
+```
 
 7. Push the new documentation to Github:
 
-`git push origin <working branch>`
+```
+git add *
+git commit -m 'Updated documentation ...'
+git push origin <working branch>
+```
+
 After some minutes, the documentation will be available online.
 
 Note: Whenever the documentation is updated, it is necessary to first do the commands `make clean` and then `make html`. If the general structure of the documentation is modified it is necessary, before doing these commands, to remove the directories `_autosummary` and `_auto_examples`.
