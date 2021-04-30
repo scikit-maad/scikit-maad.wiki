@@ -5,7 +5,7 @@
 ## Versioning
 - See https://semver.org/
 
-Short resume from https://stackoverflow.com/questions/3826580/what-rules-does-software-version-numbering-follow 
+Short resume from https://stackoverflow.com/questions/3826580/what-rules-does-software-version-numbering-follow  
 The usual method I have seen is X.Y.Z, which generally corresponds to major.minor.patch:
 * Major version numbers change whenever there is some significant change being introduced. For example, a large or potentially backward incompatible change to a software package.
 * Minor version numbers change when a new, minor feature is introduced or when a set of smaller features is rolled out.
