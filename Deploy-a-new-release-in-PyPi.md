@@ -51,6 +51,11 @@ conda activate test_venv
 pip install -i https://test.pypi.org/simple/ scikit-maad==<version>
 conda list
 ```
+
+Note: In Unix, it might be necessary to clear the $PYTHONPATH since this points to the local version. From the Unix Shell type:
+```bash
+unset PYTHONPATH
+```
 ### 6. Make all the necessary tests and check that the information is correctly displayed in TestPyPi.
 
 ### 7. Once everything is correct, upload to PyPi.
