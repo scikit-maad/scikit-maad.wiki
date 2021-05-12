@@ -52,7 +52,7 @@ pip install -i https://test.pypi.org/simple/ scikit-maad==<version>
 conda list
 ```
 
-Note: In Unix, it might be necessary to clear the $PYTHONPATH since this points to the local version. From the Unix Shell type:
+Note: In Unix, it might be necessary to clear the shell variable $PYTHONPATH since this points to the local version of scikit-maad. From the Unix Shell type:
 ```bash
 unset PYTHONPATH
 ```
