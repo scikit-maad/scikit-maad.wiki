@@ -24,6 +24,10 @@ pip install twine --upgrade
 
 ### 2. Edit files setup.py and maad/version.py
 
+* New version name
+* Update dependencies
+* Update contact information
+
 ### 3. Remove old distributions and compile the packaging
 
 ```bash
