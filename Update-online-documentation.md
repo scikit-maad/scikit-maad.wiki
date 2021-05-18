@@ -17,9 +17,9 @@ From a Unix terminal, follow these steps:
 
 1. Go to the sphinx directory
 
-`~/scikit-maad/docs/sphinx/`
+`~/scikit-maad/docs/`
 
-2. Check that the directory `~/scikit-maad/docs/sphinx/_static` exists. If it is not there, make the new directory.
+2. Check that the directory `~/scikit-maad/docs/_static` exists. If it is not there, make the new directory.
 
 `mkdir _static`
 
@@ -31,21 +31,22 @@ From a Unix terminal, follow these steps:
 
 `make html`
 
-5. The result can be checked in the build directory: `~/scikit-maad/docs/sphinx/_build/html/`
+5. The result can be checked in the build directory: `~/scikit-maad/docs/_build/html/`
 
-6. If the documentation is ok, make a copy in ~/scikit-maad/docs/
-
-```
-cd ../../ # go back to the ~/scikit-maad root directory
-cp -a docs/sphinx/_build/html/. docs/
-```
-
-7. Push the new documentation to Github:
+6. If the documentation is ok, make a copy in the documentation repository `~/scikit-maad.github.io/docs/`
 
 ```
-git add *
+cd .. # go back to the root directory
+cp -a docs/_build/html/. ../scikit-maad.github.io/docs/
+```
+
+7. Go to the documentation repository and push the new documentation to Github:
+
+```
+cd ../scikit-maad.github.io/
+git add .
 git commit -m 'Updated documentation ...'
-git push origin <working branch>
+git push origin master
 ```
 
 After some minutes, the documentation will be available online.
