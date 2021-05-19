@@ -1,6 +1,6 @@
 # Sphinx online documentation
 
-We use Sphinx to automatically generate an html version of the documentation. The html documentation is then uploaded to Github Pages for online access.
+We use Sphinx to automatically generate an html version of the documentation. The html documentation is then uploaded to Github Pages for online access. There is an independent repository for the documentation. To update it you need to first clone it.
 
 ## Dependencies
 
@@ -33,7 +33,7 @@ From a Unix terminal, follow these steps:
 
 5. The result can be checked in the build directory: `~/scikit-maad/docs/_build/html/`
 
-6. If the documentation is ok, make a copy in the documentation repository `~/scikit-maad.github.io/docs/`
+6. If the documentation is ok, copy the html pages to the documentation repository `~/scikit-maad.github.io/docs/`
 
 ```
 cd .. # go back to the root directory
