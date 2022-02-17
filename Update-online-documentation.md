@@ -12,18 +12,23 @@ pip install sphinx_rtd_theme, sphinx-gallery
 ```
 
 ## Update the html documentation
-
 From a Unix terminal, follow these steps:
 
-1. Go to the sphinx directory
+1. To begin, go to the scikit-maad repository and make sure you are up to date with the remote repository
+```
+cd ~/scikit-maad/
+git pull
+```
 
-`~/scikit-maad/docs/`
+2. Go to the sphinx directory
 
-2. Check that the directory `~/scikit-maad/docs/_static` exists. If it is not there, make the new directory.
+`cd ~/scikit-maad/docs/`
+
+3. Check that the directory `~/scikit-maad/docs/_static` exists. If it is not there, make the new directory.
 
 `mkdir _static`
 
-3. Remove the current documentation.
+4. Remove the current documentation.
 
 `make clean`
 
