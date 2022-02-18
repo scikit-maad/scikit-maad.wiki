@@ -63,6 +63,8 @@ unset PYTHONPATH
 ```
 ### 6. Make all the necessary tests and check that the information is correctly displayed in TestPyPi.
 
+Take your time to verify the examples and make tests to be sure that the new version is running correctly.
+
 ### 7. Once everything is correct, upload to PyPi.
 
 `twine upload dist/*`
