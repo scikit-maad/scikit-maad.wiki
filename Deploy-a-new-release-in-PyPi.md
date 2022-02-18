@@ -1,9 +1,9 @@
-Basic info for configuring setup.py and uploading the package to Pypi
----------------------------------------------------------------------
-
 Before you begin:
 - Estimated duration: 2 hours
 - Take your time to verify the correct building of the new version, test the functions and be sure about the compatibility of the new release.
+
+Basic info for configuring setup.py and uploading the package to Pypi
+---------------------------------------------------------------------
 
 **Note**: The way Python packages is shifting and this set of instructions will need to be modified soon. More info [here](https://setuptools.readthedocs.io/en/latest/userguide/quickstart.html#id2).
 
