@@ -51,8 +51,7 @@ If every thing is setup, just run on the terminal:
 
 ### 5. check if module can be installed in a virtual environment 
 
-Install pip into your virtual environment
-Then don't forget to add the argument --extra-index-url https://pypi.org/simple/ in order to be able to install the other packages that are needed to run scikit-maad
+Install pip into your virtual environment. Then, don't forget to add the argument --extra-index-url https://pypi.org/simple/ in order to be able to install the other packages that are required to run scikit-maad
 ```bash
 conda create --name test_venv
 conda activate test_venv
