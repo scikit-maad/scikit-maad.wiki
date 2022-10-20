@@ -49,10 +49,14 @@ If every thing is setup, just run on the terminal:
 
 `python3 -m twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 
-### 5. check if module can be installed in a virtual environment (--extra-index-url https://pypi.org/simple/ is required to be able to install the other packages that are needed to run scikit-maad
+### 5. check if module can be installed in a virtual environment 
+
+Install pip into your virtual environment
+Then don't forget to add the argument --extra-index-url https://pypi.org/simple/ in order to be able to install the other packages that are needed to run scikit-maad
 ```bash
 conda create --name test_venv
 conda activate test_venv
+conda install pip
 pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ scikit-maad==<version>
 conda list
 ```
