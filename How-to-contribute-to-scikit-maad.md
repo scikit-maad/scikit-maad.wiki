@@ -5,7 +5,7 @@ Improvements and new features are greatly appreciated. If you would like to cont
 3. Discuss implementation details on the issue thread and reach consensus.
 4. Once consensus is reached, start a pull request. Be sure to **always discuss the feature/fix before creating a pull request**.
 5. Implement the feature/fix ensuring all test unit pass and full documentation is available and updated.
-6. Request code review obnce the pull request is ready for review.
+6. Request code review once the pull request is ready for review.
 7. Fix requested changes until the pull requested is approved.
 8. Once approved, the changes will be merged into the development branch. If necessary, the package will have a new release.
 
