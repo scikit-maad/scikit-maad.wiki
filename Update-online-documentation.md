@@ -14,7 +14,7 @@ pip install sphinx_rtd_theme, sphinx-gallery
 ## Update the html documentation
 From a Unix terminal, follow these steps:
 
-1. To begin, go to the scikit-maad repository and make sure you are up to date with the remote repository
+1. To begin, go to the scikit-maad repository and make sure you are up to date with the latest updates on the remote repository
 ```
 cd ~/scikit-maad/
 git pull
@@ -28,24 +28,25 @@ git pull
 
 `mkdir _static`
 
-4. Remove the current documentation.
+4. Remove the current documentation: `make clean`
 
-`make clean`
+5. Generate new documentation: `make html`
 
-4. Generate new documentation.
+6. If necessary, fix errors and warnings.
 
-`make html`
+Whenever the documentation is updated, it is necessary to first do the commands `make clean` and then `make html`. If the general structure of the documentation is modified it is necessary, before doing these commands, to remove the directories `_autosummary` and `_auto_examples`.
 
-5. The result can be checked in the build directory: `~/scikit-maad/docs/_build/html/`
+7. The new web documentation can be checked in the build directory: `~/scikit-maad/docs/_build/html/`
 
-6. If the documentation is ok, copy the html pages to the documentation repository `~/scikit-maad.github.io/docs/`
+8. If the documentation is ok, copy the html pages to the documentation repository `~/scikit-maad.github.io/docs/`
+Note that the web documentation is on a different repository ([link doc repo](https://github.com/scikit-maad/scikit-maad.github.io)).
 
 ```
 cd .. # go back to the root directory
 cp -a docs/_build/html/. ../scikit-maad.github.io/docs/
 ```
 
-7. Go to the documentation repository and push the new documentation to Github:
+9. Go to the documentation repository and push the new documentation to Github:
 
 ```
 cd ../scikit-maad.github.io/
@@ -55,8 +56,6 @@ git push origin master
 ```
 
 After some minutes, the documentation will be available online.
-
-Note: Whenever the documentation is updated, it is necessary to first do the commands `make clean` and then `make html`. If the general structure of the documentation is modified it is necessary, before doing these commands, to remove the directories `_autosummary` and `_auto_examples`.
 
 ## Documentation format
 
