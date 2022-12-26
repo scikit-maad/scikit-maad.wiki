@@ -1,5 +1,3 @@
-# Sphinx online documentation
-
 We use Sphinx to automatically generate an html version of the documentation. The html documentation is then uploaded to Github Pages for online access. There is an independent repository for the documentation. To update it you need to first clone it.
 
 ## Dependencies
