@@ -11,6 +11,10 @@ pip install -U sphinx
 pip install sphinx_rtd_theme, sphinx-gallery
 ```
 
+## Documentation format
+
+The documentation is done using the **[numpydoc format](https://numpydoc.readthedocs.io/en/latest/example.html#r1a7d9ce27141-1)**. Please take into account the spaces between sections and a correct indentation in the paragraphs.
+
 ## Update the html documentation
 From a Unix terminal, follow these steps:
 
@@ -56,7 +60,3 @@ git push origin master
 ```
 
 After some minutes, the documentation will be available online.
-
-## Documentation format
-
-The documentation is done using the **[numpydoc format](https://numpydoc.readthedocs.io/en/latest/example.html#r1a7d9ce27141-1)**. Please take into account the spaces between sections and a correct indentation in the paragraphs.
