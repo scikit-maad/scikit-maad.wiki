@@ -47,8 +47,16 @@ Note that the web documentation is on a different repository ([link doc repo](ht
 cd .. # go back to the root directory
 cp -a docs/_build/html/. ../scikit-maad.github.io/docs/
 ```
+9. Commit and push changes to the **scikit-maad repository**:
 
-9. Go to the documentation repository and push the new documentation to Github:
+```
+git add *
+git commit -m 'Updating string for documentation'
+git push origin production
+```
+
+
+10. Go to the documentation repository and push the new documentation to Github:
 
 ```
 cd ../scikit-maad.github.io/
