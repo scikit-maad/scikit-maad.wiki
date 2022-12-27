@@ -56,7 +56,7 @@ git push origin production
 ```
 
 
-10. Go to the documentation repository and push the new documentation to Github:
+10. Go to the **documentation repository** and push the new documentation to Github:
 
 ```
 cd ../scikit-maad.github.io/
