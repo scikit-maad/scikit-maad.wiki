@@ -1,7 +1,7 @@
 1. Update branch develop from remote repository 
 `git pull origin production`
 2. Check and resolve conflicts if necessary
-3. Create new branch from develop `git checkout -b new_branch develop`
+3. Create new branch from production `git checkout -b new_branch production`
 4. Implement new functionality with multiple commits according to each working case
 5. Push the branch to the GitHub repository `git push origin new_branch`
 6. From Github, select new branch and create a Pull Request to develop branch and assign it to a collaborator.
