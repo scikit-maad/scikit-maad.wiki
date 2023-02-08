@@ -16,6 +16,11 @@ In order to make your contribution best suited and keep a homogeneous package, w
 
 Reliable documentation is a must. It will make information easily accessible, helping new users learn quickly. For scikit-maad, we ask to follow the [numpy format](https://numpydoc.readthedocs.io/en/latest/example.html#). This allows us to have compile an online html documentation with [Sphynx](https://www.sphinx-doc.org/en/master/).
 
+You can test the docstring format with:
+```
+
+python -m doctest -v filename.py
+```
 ### Variable names
 - audio signal: `s`
 - Frequency sampling or sampling frequency: `fs`
