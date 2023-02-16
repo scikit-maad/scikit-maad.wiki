@@ -33,22 +33,22 @@ When the package is ready to be review, let's have a look to the reviewing list 
 
 The package includes all the following forms of documentation:
 
-- [ ] **A statement of need** clearly stating problems the software is designed to solve and its target audience in README.
-- [ ] **Installation instructions:** for the development version of the package and any non-standard dependencies in README.
+- [x] **A statement of need** clearly stating problems the software is designed to solve and its target audience in README.
+- [x] **Installation instructions:** for the development version of the package and any non-standard dependencies in README.
 - [ ] **Vignette(s)** demonstrating major functionality that runs successfully locally.
-- [ ] **Function Documentation:** for all user-facing functions.
-- [ ] **Examples** for all user-facing functions.
+- [x] **Function Documentation:** for all user-facing functions.
+- [x] **Examples** for all user-facing functions.
 - [ ] **Community guidelines** including contribution guidelines in the README or CONTRIBUTING.
 - [ ] **Metadata** including author(s), author e-mail(s), a url, and any other relevant metadata e.g., in a `pyproject.toml` file or elsewhere.
 
 Readme file  requirements
 The package meets the readme requirements below:
 
-- [ ] Package has a README.md file in the root directory.
+- [x] Package has a README.md file in the root directory.
 
 The README should include, from top to bottom:
 
-- [ ] The package name
+- [x] The package name
 - [ ] Badges for:
     - [ ] Continuous integration and test coverage,
     - [ ] Docs building (if you have a documentation website),
