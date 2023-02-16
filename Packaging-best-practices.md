@@ -24,10 +24,11 @@ below.
 - [x] **Archive**: The repository DOI resolves correctly.
 - [ ] **Version**: Does the release version given match the GitHub release (v1.0.0)?
 
+---
 
 # Package Review
 
-When the package is ready to be review, let's have a look to the reviewing list in order to be sure that the package fulfils everything.
+When the package is ready to be reviewed, let's have a look to the reviewing list of requirements in order to be sure that the package fulfils everything.
 
 #### Documentation
 
@@ -101,15 +102,3 @@ The package contains a `paper.md` matching [JOSS's requirements](http://joss.the
 - [ ] **Authors:** A list of authors with their affiliations
 - [ ] **A statement of need** clearly stating problems the software is designed to solve and its target audience.
 - [ ] **References:** With DOIs for all those that have one (e.g. papers, datasets, software).
-
-#### Final approval (post-review)
-
-- [ ] **The author has responded to my review and made changes to my satisfaction. I recommend approving this package.**
-
-Estimated hours spent reviewing:
-
----
-
-#### Review Comments
-
-
