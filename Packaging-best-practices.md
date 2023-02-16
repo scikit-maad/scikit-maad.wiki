@@ -89,16 +89,3 @@ Package structure should follow general community best-practices. In general ple
     A few notable highlights to look at:
     - [x] Package supports modern versions of Python and not [End of life versions](https://endoflife.date/python).
     - [ ] [TO JSU et SH] Code format is standard throughout package and follows PEP 8 guidelines (CI tests for linting pass (pylint)
-
-#### For packages also submitting to JOSS
-
-- [ ] The package has an **obvious research application** according to JOSS's definition in their [submission requirements](http://joss.theoj.org/about#submission_requirements).
-
-*Note:* Be sure to check this carefully, as JOSS's submission requirements and scope differ from pyOpenSci's in terms of what types of packages are accepted.
-
-The package contains a `paper.md` matching [JOSS's requirements](http://joss.theoj.org/about#paper_structure) with:
-
-- [ ] **A short summary** describing the high-level functionality of the software
-- [ ] **Authors:** A list of authors with their affiliations
-- [ ] **A statement of need** clearly stating problems the software is designed to solve and its target audience.
-- [ ] **References:** With DOIs for all those that have one (e.g. papers, datasets, software).
