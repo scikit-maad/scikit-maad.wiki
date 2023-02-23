@@ -7,15 +7,15 @@ below.
 
 - [x] **Installation** The package can be installed from a community repository such as PyPI (preferred), and/or a community channel on conda (e.g. conda-forge, bioconda).
   - [x] The package imports properly into a standard Python environment `import package-name`.
-- [ ] **Fit** The package meets criteria for [fit](https://www.pyopensci.org/peer-review-guide/about/package-scope.html) and [overlap](https://www/pyopensci.org/peer-review-guide/about/package-scope.html#package-overlap).
+- [x] **Fit** The package meets criteria for [fit](https://www.pyopensci.org/peer-review-guide/about/package-scope.html) and [overlap](https://www/pyopensci.org/peer-review-guide/about/package-scope.html#package-overlap).
 - [x] **Documentation** The package has sufficient online documentation to allow us to evaluate package function and scope *without installing the package*. This includes:
   - [x] User-facing documentation that overviews how to install and start using the package.
   - [x] Short tutorials that help a user understand how to use the package and what it can do for them.
   - [x] API documentation (documentation for your code's functions, classes, methods and attributes): this includes clearly written docstrings with variables defined using a standard docstring format. *We suggest using the [Numpy](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) docstring format*.
 - [ ] Core GitHub repository Files
-  - [ ] [TO JSU] **README** The package has a `README.md` file with clear explanation of what the package does, instructions on how to install it, and a link to development instructions.
-  - [ ] [TO JSU] **Contributing File** The package has a `CONTRIBUTING.md` file that details how to install and contribute to the package.
-  - [ ] [TO JSU] **Code of Conduct** The package has a `Code of Conduct` file.
+  - [x] [TO JSU] **README** The package has a `README.md` file with clear explanation of what the package does, instructions on how to install it, and a link to development instructions.
+  - [x] [TO JSU] **Contributing File** The package has a `CONTRIBUTING.md` file that details how to install and contribute to the package.
+  - [x] [TO JSU] **Code of Conduct** The package has a `Code of Conduct` file.
   - [x] **License** The package has an [OSI approved license](https://opensource.org/licenses).
 - [ ] [TO SH] **Issue Submission Documentation** All of the information is filled out in the `YAML` header of the issue (located at the top of the issue template).
 - [ ] [TO SH] **Automated tests** Package has a testing suite and is tested via GitHub actions or another Continuous Integration service.
@@ -38,8 +38,8 @@ The package includes all the following forms of documentation:
 - [x] **Installation instructions:** for the development version of the package and any non-standard dependencies in README.
 - [x] **Vignette(s)** demonstrating major functionality that runs successfully locally.
 - [x] **Function Documentation:** for all user-facing functions.
-- [ ] [TO JSU] **Examples** for all user-facing functions.
-- [ ] [TO JSU] **Community guidelines** including contribution guidelines in the README or CONTRIBUTING.
+- [ ] [TO JSU] **Examples** for all user-facing functions. Check and test all examples
+- [x] [TO JSU] **Community guidelines** including contribution guidelines in the README or CONTRIBUTING.
 - [ ] [TO SH] **Metadata** including author(s), author e-mail(s), a url, and any other relevant metadata e.g., in a `pyproject.toml` file or elsewhere.
 
 Readme file  requirements
