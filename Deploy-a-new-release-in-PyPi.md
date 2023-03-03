@@ -2,6 +2,77 @@ Before you begin:
 - Estimated duration: 2 hours
 - Take your time to verify the correct building of the new version, test the functions and be sure about the compatibility of the new release.
 
+# UPDATED WAY OF PACKAGING
+
+## 1. Set up your environment
+
+Install or update flit.
+```bash 
+pip install flit
+pip install flit --upgrade
+```
+
+Set up a .pyprc file on home directory. This is used to tell where to upload the distributions.
+```bash
+[distutils]
+index-servers =
+   pypi
+   testpypi
+
+[pypi]
+repository = https://upload.pypi.org/legacy/
+username = scikit-maad
+
+[testpypi]
+repository = https://test.pypi.org/legacy/
+username = scikit-maad
+```
+Open account at [TestPyPi](https://packaging.python.org/guides/using-testpypi/)
+
+## 2. Edit file pyproyect.toml and maad/version.py
+Include
+* New version name
+* Update dependencies
+* Update contact information
+
+## 3. Build distribution
+Note: flit forces you to commit all changes before building. so run `git commit` before building.
+```bash
+flit build
+```
+Check that build is ok looking at new files on `/dist` folder
+
+## 4. Upload distribution to testpy
+```
+flit publish —repository testpy
+```
+
+## 5. check if module can be installed in a virtual environment 
+
+Install pip into your virtual environment. Then, don't forget to add the argument --extra-index-url https://pypi.org/simple/ in order to be able to install the other packages that are required to run scikit-maad
+```bash
+conda create --name test_venv
+conda activate test_venv
+conda install pip
+pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ scikit-maad==<version>
+conda list
+```
+
+Note: In Unix, it might be necessary to clear the shell variable $PYTHONPATH since this points to the local version of scikit-maad. From the Unix Shell type:
+```bash
+unset PYTHONPATH
+```
+
+## 6. Make all the necessary tests and check that the information is correctly displayed in TestPyPi.
+
+Take your time to verify the examples and make tests to be sure that the new version is running correctly.
+
+## 7. Once everything is correct, upload to PyPi.
+
+`flit publish —repository pypi`
+
+# DEPRECATED WAY OF PACKAGING
+
 Basic info for configuring setup.py and uploading the package to Pypi
 ---------------------------------------------------------------------
 
