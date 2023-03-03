@@ -32,7 +32,9 @@ Open account at [TestPyPi](https://packaging.python.org/guides/using-testpypi/)
 ## 2. Edit file pyproyect.toml and maad/version.py
 Include
 * New version name
-* Update dependencies
+* Update dependencies:
+Check how to add dependencies to avoid problems with installation.
+https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
 * Update contact information
 
 ## 3. Build distribution
@@ -57,6 +59,8 @@ conda install pip
 pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ scikit-maad==<version>
 conda list
 ```
+Note: dependencies do not resolve well on TestPy, so you will have to install dependencies manually.
+https://stackoverflow.com/questions/72907182/python-pip-pip-install-cannot-find-a-version-that-satisfies-a-requirement-des
 
 Note: In Unix, it might be necessary to clear the shell variable $PYTHONPATH since this points to the local version of scikit-maad. From the Unix Shell type:
 ```bash
