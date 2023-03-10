@@ -8,6 +8,6 @@
 7. Check the Pull Request
 8. Once the Pull Request approved, and if there are no conflicts, make a merge of the new branch from Github ( this is done by the person who creates the pull request).
 9. Remove the new branch from Github
-10. In the local repository, go back to the develop branch. `git checkout develop`
-11. Update the develop branch in the local repository `git pull origin develop -p`
+10. In the local repository, go back to the develop branch. `git checkout production`
+11. Update the develop branch in the local repository `git pull origin production -p`
 12. Remove the new branch in the local repository `git branch -d new_branch`
