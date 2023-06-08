@@ -48,3 +48,10 @@ Make sure that you are collecting all the test functions. Then run test and chec
 pytest --collect-only test_alpha_indices.py
 pytest test_alpha_indices.py
 ```
+
+## 4. Calculating coverage
+
+```shell
+cd scikit-maad
+pytest tests/ --cov=maad
+```
