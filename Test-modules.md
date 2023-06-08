@@ -1,4 +1,5 @@
 Automated tests are fundamental to further develop scikit-maad and are currently being developed for each module.
+See the book [Python Packages](https://py-pkgs.org/05-testing#testing-workflow) for further information.
 
 # Dependencies
 We use the [pytest](https://docs.pytest.org/en/6.2.x/) Python package to easily test scripts.
