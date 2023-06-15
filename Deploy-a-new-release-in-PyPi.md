@@ -44,9 +44,9 @@ flit build
 ```
 Check that build is ok looking at new files on `/dist` folder
 
-## 4. Upload distribution to testpy
+## 4. Upload distribution to testpypi
 ```
-flit publish —repository testpy
+flit publish --repository testpypi
 ```
 
 ## 5. check if module can be installed in a virtual environment 
