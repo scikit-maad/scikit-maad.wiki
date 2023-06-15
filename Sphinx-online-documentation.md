@@ -6,7 +6,7 @@ To update the documentation you will need the last Sphinx version and two extens
 
 ```bash
 pip install -U sphinx
-pip install sphinx_rtd_theme sphinx-gallery, sphinx_autodoc_typehints, numpydoc
+pip install sphinx_rtd_theme sphinx-gallery sphinx_autodoc_typehints numpydoc
 ```
 
 ## Documentation format
