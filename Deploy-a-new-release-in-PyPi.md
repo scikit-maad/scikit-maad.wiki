@@ -1,6 +1,5 @@
-Before you begin:
-- Estimated duration: 2 hours
-- Take your time to verify the correct building of the new version, test the functions and be sure about the compatibility of the new release.
+> [!NOTE]  
+> **Estimated duration: 2 hours**. Take your time to verify the correct building of the new version, test the functions and be sure about the compatibility of the new release.
 
 # UPDATED WAY OF PACKAGING
 
