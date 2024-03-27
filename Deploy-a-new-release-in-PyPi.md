@@ -11,7 +11,7 @@ pip install flit
 pip install flit --upgrade
 ```
 
-Set up a .pyprc file on home directory. This is used to tell where to upload the distributions.
+Set up a .pyprc file on home directory. This is used to tell where to upload the distributions. More information [here](https://packaging.python.org/en/latest/specifications/pypirc/).
 ```bash
 [distutils]
 index-servers =
