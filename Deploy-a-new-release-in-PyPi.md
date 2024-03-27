@@ -3,6 +3,10 @@
 
 # UPDATED WAY OF PACKAGING
 
+## Before you begin
+- Merge branch `production` to `master` branch. Create pull request on [GitHub](https://github.com/scikit-maad/scikit-maad/pulls). You will need a reviewer.
+- Add a Tag for this release on `production`: click on [Release](https://github.com/scikit-maad/scikit-maad/releases) to open the release/tag page. On the new page, click on Draft a new release and fill the form.
+
 ## 1. Set up your environment
 
 Install or update flit.
@@ -20,13 +24,15 @@ index-servers =
 
 [pypi]
 repository = https://upload.pypi.org/legacy/
-username = scikit-maad
+username = __token__
+password = XXXXXXXXX
 
 [testpypi]
 repository = https://test.pypi.org/legacy/
-username = scikit-maad
+username = __token__
+password = XXXXXXXXX
 ```
-Open account at [TestPyPi](https://packaging.python.org/guides/using-testpypi/)
+As of June 2023, TestPyPi and PyPi does not allow to upload a package release using user and password. You will need to open an account and set up an API token. More information [here](https://pypi.org/help/#apitoken). 
 
 ## 2. Edit file pyproyect.toml and maad/version.py
 Include
