@@ -21,6 +21,8 @@ From a Unix terminal, follow these steps:
 cd ~/scikit-maad/
 git pull
 ```
+In addition, revise that the file doc/conf.py has the correct year on line `copyright = '2024, scikit-maad development team'`
+
 
 2. Go to the sphinx directory
 
