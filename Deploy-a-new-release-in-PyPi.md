@@ -4,8 +4,9 @@
 # UPDATED WAY OF PACKAGING
 
 ## Before you begin
-- Merge branch `production` to `master` branch. Create pull request on [GitHub](https://github.com/scikit-maad/scikit-maad/pulls). You will need a reviewer.
+- Increment version number in file `maad/version.py`
 - Add a Tag for this release on `production`: click on [Release](https://github.com/scikit-maad/scikit-maad/releases) to open the release/tag page. On the new page, click on Draft a new release and fill the form.
+- Merge branch `production` to `master` branch. Create pull request on [GitHub](https://github.com/scikit-maad/scikit-maad/pulls). You will need a reviewer.
 
 ## 1. Set up your environment
 
@@ -34,9 +35,7 @@ password = XXXXXXXXX
 ```
 As of June 2023, TestPyPi and PyPi does not allow to upload a package release using user and password. You will need to open an account and set up an API token. More information [here](https://pypi.org/help/#apitoken). 
 
-## 2. Edit file pyproyect.toml and maad/version.py
-Include
-* New version name
+## 2. Revise `pyproyect.toml` file
 * Update dependencies:
 Check how to add dependencies to avoid problems with installation.
 https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
