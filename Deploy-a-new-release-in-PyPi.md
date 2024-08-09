@@ -31,7 +31,8 @@ repository = https://test.pypi.org/legacy/
 username = __token__
 password = XXXXXXXXX
 ```
-As of June 2023, TestPyPi and PyPi does not allow to upload a package release using user and password. You will need to open an account and set up an API token. More information [here](https://pypi.org/help/#apitoken). 
+As of June 2023, TestPyPi and PyPi does not allow to upload a package release using user and password. You will need to open an account and set up an API token. More information [here](https://pypi.org/help/#apitoken).
+
 > [!NOTE]  Two-Factor Authentication (2FA)
 > For setting a new Token you will need to contact [juansulloa](https://github.com/juansulloa)
 
