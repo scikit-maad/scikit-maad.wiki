@@ -1,8 +1,6 @@
 > [!NOTE]  
 > **Estimated duration: 2 hours**. Take your time to verify the correct building of the new version, test the functions and be sure about the compatibility of the new release.
 
-# UPDATED WAY OF PACKAGING
-
 ## Before you begin
 - Increment version number in file `maad/version.py`
 - Add a Tag for this release on `production`: click on [Release](https://github.com/scikit-maad/scikit-maad/releases) to open the release/tag page. On the new page, click on Draft a new release and fill the form.
@@ -34,6 +32,8 @@ username = __token__
 password = XXXXXXXXX
 ```
 As of June 2023, TestPyPi and PyPi does not allow to upload a package release using user and password. You will need to open an account and set up an API token. More information [here](https://pypi.org/help/#apitoken). 
+> [!NOTE]  Two-Factor Authentication (2FA)
+> For setting a new Token you will need to contact [juansulloa](https://github.com/juansulloa)
 
 ## 2. Revise `pyproyect.toml` file
 * Update dependencies:
