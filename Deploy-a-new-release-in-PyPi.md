@@ -78,4 +78,4 @@ Take your time to verify the examples and make tests to be sure that the new ver
 
 ## 7. Once everything is correct, upload to PyPi.
 
-`flit publish —-repository pypi`
+`flit publish --repository pypi`
