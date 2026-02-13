@@ -4,7 +4,12 @@
 ## Before you begin
 - Increment version number in file `maad/version.py`
 - Add a Tag for this release on `production`: click on [Release](https://github.com/scikit-maad/scikit-maad/releases) to open the release/tag page. On the new page, click on Draft a new release and fill the form.
+
 - Merge branch `production` to `master` branch. Create pull request on [GitHub](https://github.com/scikit-maad/scikit-maad/pulls). You will need a reviewer.
+
+Click on the “Pull requests” tab > Click “New pull request” > Select branches
+base: → the branch you want to merge into (e.g., master)
+compare: → the branch you want to merge from (e.g., production)
 
 ## 1. Set up your environment
 
